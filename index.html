@@ -1,23 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transparent Login Form</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class="loginBox">
-        <img src="user.png" alt="" class="user">
-        <h2>Log in here</h2>
-        <form >
-            <p>Email</p>
-            <input type="text" name="" id="" placeholder="Enter Email" class="text">
-            <p>Password</p>
-            <input type="password" name="" id="" placeholder=".........." class="password">
-            <input type="submit" value="Sing In" class="sub">
-            <a href="#">Forget Password</a>
-        </form>
-    </div>
+  <main class="login-wrapper">
+    <form class="login-box" action="#" method="post">
+      <div class="avatar-container">
+        <img src="user.png" alt="User Avatar" class="avatar" />
+      </div>
+
+      <h1 class="title">Log In Here</h1>
+
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter Email"
+          required
+        />
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="•••••••"
+          required
+        />
+      </div>
+
+      <button type="submit" class="btn-signin">Sign In</button>
+
+      <div class="form-footer">
+        <a href="#" class="forgot-link">Forget Password</a>
+      </div>
+    </form>
+  </main>
 </body>
 </html>
